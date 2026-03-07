@@ -136,6 +136,7 @@ Provides an overall snapshot of lending performance.
 * Average Interest Rate
 * Average Debt-To-Income Ratio
 * Good Loan vs Bad Loan Ratio
+<img width="1267" height="714" alt="Screenshot 2026-03-06 234312" src="https://github.com/user-attachments/assets/bc33fa4a-8102-4d54-b782-9d6caf2a6b69" />
 
 ---
 
@@ -175,6 +176,7 @@ Visualizes lending trends across multiple business dimensions.
 * Rent
 * Own
 * Mortgage
+<img width="1266" height="715" alt="Screenshot 2026-03-06 234353" src="https://github.com/user-attachments/assets/1ee210d7-c19f-4a90-b649-3ceb4d2b378c" />
 
 ---
 
@@ -188,6 +190,7 @@ Provides granular data for deeper analysis including:
 * Loan performance indicators
 
 This enables **drill-down exploration of loan records.**
+<img width="1262" height="710" alt="Screenshot 2026-03-06 234423" src="https://github.com/user-attachments/assets/907798bd-5a93-415f-8ab2-61875d096061" />
 
 ---
 
